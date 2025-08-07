@@ -1,0 +1,103 @@
+/* ...existing code... */
+
+.plus {
+    background: #2ecc40;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    margin: 10px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.plus:hover {
+    background: #27ae60;
+    transform: scale(1.1) rotate(10deg);
+    cursor: pointer;
+    transform: scale(1.5);
+    transition: 0.5s;
+}
+
+.plus:active {
+    background: #145a32;
+    transform: scale(0.95);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.item {
+    background: #fff;
+    color: #333;
+    padding: 10px 20px;
+    margin: 8px 0;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    transition: background 0.3s, color 0.3s;
+}
+
+.item:hover {
+    background: #2ecc40;
+    color: #fff;
+    cursor: pointer;
+    transform: scale(1.5);
+    transition: 0.5s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+
+}
+
+/* ...existing code... */
+/* ...existing code... */
+
+body {
+    /* Animated RGB gradient background */
+    background: linear-gradient(270deg, #ff0000, #00ff00, #0000ff, #ff0000);
+    background-size: 600% 600%;
+    animation: rgbBackground 10s ease infinite;
+}
+
+@keyframes rgbBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ...existing code... */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: rgba(0,0,0,0.4); /* Adjust opacity for darkness */
+    pointer-events: none;
+}
+/* ...existing code... */
+
+.pill {
+    display: inline-block;
+    background: #2ecc40;
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    margin: 2px 0;
+    transition: background 0.3s;
+}
+.pill:not(:last-child) {
+    margin-right: 8px;
+}
+
+/* ...existing code... */
